@@ -10,9 +10,12 @@ Make similar to Unity "BreakoutClone" project.
     * [ ] handle lives
     * [ ] move images out of 'src' folder
 
+* controls
+    * [ ] smooth left/right movement
+    * [ ] start/restart button (launch)
+
 * UI
     * [ ] fonts...
-    * [ ] start/restart button (launch)
 	* [ ] pause button
     * [ ] win screen
     * [ ] game over screen
