@@ -2,7 +2,10 @@
 
 ## Description
 
-Breakout clone in JavaScript.
+Extremely basic clone of the **Breakout** classic game in JavaScript.
+
+![BreakoutJS](breakout-js.jpg)
+
 
 ## Usage
 
