@@ -1,10 +1,12 @@
+![BreakoutJS Title](breakout-js-title.png)
+
 # Breakout JS
 
 ## Description
 
 Extremely basic clone of the **Breakout** classic game in JavaScript.
 
-![BreakoutJS](breakout-js.jpg)
+![BreakoutJS Gameplay](breakout-js-gameplay.jpg)
 
 
 ## Usage
